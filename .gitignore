@@ -1,0 +1,15 @@
+# Archivos auxiliares de compilacion LaTeX.
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*_compilado/
+
+# Motor TinyTeX portable descargado localmente.
+tex/
+tex_download.zip
